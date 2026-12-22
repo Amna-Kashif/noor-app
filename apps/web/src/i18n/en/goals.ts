@@ -1,0 +1,78 @@
+export const goals = {
+  p_quran: "Read Quran", p_tafseer: "Read Tafseer", p_name: "Learn one Name of Allah", p_prophet: "Learn or revise a Prophet's name",
+  p_azkarMorning: "Morning adhkar", p_azkarEvening: "Evening adhkar", p_salah: "Pray Salah", p_hadith: "Read a Hadith", p_dua: "Make personal du'a",
+  p_charity: "Give charity or do a good deed", p_reflect: "Reflect on one Islamic lesson", p_memorize: "Memorize or revise something", p_gratitude: "Gratitude journaling",
+
+  // page
+  title: "Daily Goals", subtitle: "Small, steady steps — at your own pace.", hijriSuffix: "AH", loading: "Loading your goals…",
+  tabsLabel: "Daily Goals sections", tabToday: "Today", tabProgress: "Progress", tabReflect: "Reflect",
+
+  // today
+  todayRing: "today", ringSummary: "{met} of {total} daily goals", ringEmpty: "Add a daily goal to see your day here.",
+  allDone: "All of today's daily goals are done. May Allah accept it.", partway: "Every step counts.", notYet: "A fresh day — begin with whatever feels easiest.",
+  done_0: "Beautiful — may Allah accept it.", done_1: "One more good deed, alhamdulillah.", done_2: "Well done. Gentle and steady.", done_3: "May Allah put barakah in it.",
+  hadithParaphrase: "The Prophet ﷺ taught that the deeds most beloved to Allah are those done regularly, even if small.",
+  hadithRef: "Sahih al-Bukhari 6464 (paraphrased)", missedNote: "Missed a day? Simply begin again.",
+  rhythm_daily: "{n}-day rhythm", rhythm_weekly: "{n}-week rhythm", rhythm_monthly: "{n}-month rhythm", best: "best {n}",
+  freq_daily: "Daily", freq_weekly: "Weekly", freq_monthly: "Monthly",
+  per_daily: "today", per_weekly: "this week", per_monthly: "this month",
+  progressOf: "{done} of {target} {unit} {period}", unit_times: "times", unit_prayers: "prayers",
+  increase: "Add one to {title}", decrease: "Remove one from {title}", countLabel: "{count} logged on this day",
+  openSection: "Open", openSectionFor: "Open the section for {title}", reminderAt: "Reminder {time}",
+  note: "Note", noteFor: "Note for {title}", notePlaceholder: "A thought, a feeling, something to remember…", noteSaved: "Note saved",
+  emptyTitle: "Begin your journey", emptyBody: "Choose a few small goals you can keep. You can change them any time.",
+  startRecommended: "Start with recommended goals", recommendedList: "Adds: {list}", orPick: "Or choose your own",
+  addGoal: "Add a goal", suggestions: "Suggestions", custom: "Custom goal", added: "Added", add: "Add",
+  addPreset: "Add {title}", suggestedForYou: "For you", recommended: "Recommended",
+  manage: "Manage goals", manageDone: "Done", paused: "Paused", pausedHint: "Paused goals rest quietly — resume whenever you're ready.",
+
+  // goal form
+  fTitle: "Goal", fTitlePh: "e.g. Call a relative", fFrequency: "How often", fTarget: "Target", fTargetHint: "How many times each period",
+  fUnit: "Unit", fUnitPh: "times", fReminder: "Reminder time (optional)", fReminderHint: "Shown on the goal as a gentle cue.",
+  presetTitleLocked: "This suggested goal's name follows your language.",
+  err_required: "Please fill this in.", err_tooLong: "That's a little long.", err_range: "Use a whole number from 1 to 10,000.", err_time: "Use a time like 06:30.",
+  createGoal: "Add goal", saveGoal: "Save", cancel: "Cancel",
+  edit: "Edit", editGoal: "Edit {title}", delete: "Delete", deleteGoal: "Delete {title}",
+  confirmDelete: "Delete this goal and its history? This can't be undone.", confirmYes: "Yes, delete", keep: "Keep it",
+  pause: "Pause", resume: "Resume", pauseGoal: "Pause {title}", resumeGoal: "Resume {title}",
+  moveUp: "Move {title} up", moveDown: "Move {title} down",
+
+  // progress
+  thisWeek: "This week", thisMonth: "This month", daysOf: "{met}/{total} days", weeksOf: "{met}/{total} weeks", countOf: "{met}/{total}",
+  calendar: "Month at a glance", prevMonth: "Previous month", nextMonth: "Next month",
+  calendarHint: "Tap a day to see or update it. Catching up on past days is always welcome.",
+  legendLess: "Less", legendMore: "More", calendarDay: "{date}: {summary}", noDaily: "no daily goals", future: "upcoming",
+  dayRatio: "{met} of {total} daily goals", futureDay: "This day hasn't come yet.", closeDay: "Close day",
+  history: "Last 12 weeks", historyHint: "Share of goals met each week (daily and weekly goals).", weekOf: "Week of {date}: {pct}%",
+  noGoalsProgress: "Your progress will appear here once you add a goal.",
+
+  // reflect
+  kindLabel: "Entry type", kind_gratitude: "Gratitude", kind_reflection: "Reflection", kind_dua: "Du'a", todaysPrompt: "Today's prompt",
+  prompt_gratitude_0: "Name one blessing from today that you almost overlooked.",
+  prompt_gratitude_1: "Who made your day a little easier? Thank Allah for them.",
+  prompt_gratitude_2: "What is something about your body or health you are thankful for?",
+  prompt_gratitude_3: "Which small comfort did you enjoy today?",
+  prompt_reflection_0: "What is one thing you learned about your deen this week?",
+  prompt_reflection_1: "When did you feel closest to Allah today?",
+  prompt_reflection_2: "What made a good deed feel easy today — and how can you repeat it?",
+  prompt_reflection_3: "What would you like tomorrow to look like, gently?",
+  prompt_dua_0: "What would you like to ask Allah for today, in your own words?",
+  prompt_dua_1: "Who would you like to remember in your du'a?",
+  prompt_dua_2: "Is there a worry you would like to place in Allah's care?",
+  prompt_dua_3: "What would you ask for your family and your community?",
+  reflectPh: "Write freely, in your own words.", reflectPrivacy: "Saved to your account and synced to your devices.",
+  saveEntry: "Save entry", entrySaved: "Saved. Thank you for taking a moment.", entryEmpty: "Write a few words first.", entryTooLong: "Please keep it under 10,000 characters.",
+  previous: "Previous entries", noEntries: "Your entries will appear here.", filterAll: "All",
+  deleteEntry: "Delete entry", confirmDeleteEntry: "Delete this entry? This can't be undone.",
+
+  // settings
+  settings: "Journey settings", grace: "Missed-day handling", graceHint: "How many missed periods in any 7 your rhythm can rest without starting over.",
+  grace_0: "No rest days", grace_1: "1 rest day", grace_2: "2 rest days",
+  resetLogs: "Reset a goal's history", resetPick: "Choose a goal", resetBtn: "Reset history", confirmReset: "Clear every logged day for “{title}”? This can't be undone.", resetDone: "History cleared.",
+  pauseAll: "Pause all goals", resumeAll: "Resume all goals",
+  reminders: "About reminders",
+  remindersBody: "Reminder times appear on your goals as a gentle cue. Noor's notifications currently cover prayer times, Suhoor and Iftar, and on the web they arrive only while the app is open or running in the background. Goal reminders don't send notifications yet.",
+  notifSettings: "Notification settings",
+  personal: "Suggestions for you", personalBody: "Based on the interests you chose:", personalNone: "Choose interests in Settings to see personal suggestions.",
+  allAdded: "You've added every suggestion for your interests.",
+} as const;

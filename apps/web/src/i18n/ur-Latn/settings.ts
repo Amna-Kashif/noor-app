@@ -1,0 +1,26 @@
+import type { Dict } from "../types";
+
+export const settings: Dict<"settings"> = {
+  title: "Settings", subtitle: "Yahan ki har cheez aap ke account mein save hoti hai aur aap ke tamam devices par sync hoti hai.",
+  profile: "Profile", displayName: "Aap ka naam", signedInAs: "{email} se sign in hain",
+  appearance: "Zahiri shakl aur accessibility", theme: "Theme", themeSystem: "System ke mutabiq", themeLight: "Roshan", themeDark: "Gehra (midnight)",
+  language: "Zubaan", languageHint: "Poori app badal jaati hai — menus, buttons, sabaq aur wazahatein. Quran ki Arabic hamesha jaisi hai waisi hi rehti hai.",
+  languageDraft: "Roman Urdu abhi musawwada hai, kisi ahl-e-ilm ne is ka jaiza nahi liya. Jo bhi cheez ghalat lage, baraye meharbani humein bata dein.",
+  textSize: "Text ka size — {n}%", reduceMotion: "Harkat kam karein", reduceMotionHint: "Gair-zaroori animation band kar deta hai. Aap ke system ki setting ka bhi lihaaz kiya jata hai.",
+  learning: "Seekhna aur zaati tarjeeh", interests: "Aap ki dilchaspiyan", interestsHint: "Rozana seekhne ki tajaweez aur sifarish kardah goals isi ke mutabiq banti hain.",
+  redoSetup: "Khair-maqdam setup dobara chalayein",
+  location: "Maqam aur calendar", moon: "Chaand dekhne ke mutabiq tabdeeli", moonNone: "Koi nahi (hisabi calendar)", moonDay: "{n} din", moonDays: "{n} din",
+  moonHint: "Agar aap ke ilaqay mein mahina hisabi tareekh se pehle ya baad mein shuru hota hai to tamam Hijri tareekhein isi hisab se aage peeche ho jaati hain.",
+  notifications: "Notifications", notifUnsupported: "Yeh browser notifications ko support nahi karta. Mobile app background mein bhi yaad dehani bhej sakti hai.",
+  notifDenied: "Notifications band hain. Address bar ke lock icon se ijazat dein, phir page reload karein.",
+  notifAsk: "Namaz, sehri aur iftar ki yaad dehani ke liye notifications ki ijazat dein.", notifEnable: "Notifications chalu karein", notifOn: "Notifications chalu hain", notifTest: "Test bhejein",
+  nPrayer: "Namaz ke auqaat", nSuhoor: "Sehri ki yaad dehani", nSuhoorHint: "Fajr se {n} minute pehle (sirf Ramazan mein)", nIftar: "Iftar ki yaad dehani", nIftarHint: "Maghrib se {n} minute pehle (sirf Ramazan mein)",
+  nQuran: "Quran ki tilawat", nWorship: "Rozana ibadat", nLastTen: "Aakhri das raatein",
+  prayerLead: "Namaz se pehle (minute)", suhoorLead: "Sehri se pehle", iftarLead: "Iftar se pehle",
+  notifNote: "Web notifications tab aati hain jab Noor khuli ho (ya app ki tarah install ho). App band hone par yaad dehani ke liye mobile app istemal karein.",
+  privacy: "Raazdari aur data", privacyText: "Aap ka ibadat ka data sirf aap ke account tak mehdood hai aur kabhi kisi se share ya farokht nahi hota. Aap kisi bhi waqt apna tamam data download ya account delete kar sakte hain.",
+  exportData: "Mera data download karein (JSON)", clearCache: "Is device ka cache saaf karein aur dobara sync karein",
+  deleteAccount: "Mera account delete karein", deleteText: "Yeh aap ka account aur server par maujood tamam sync shuda data hamesha ke liye mita deta hai. Yeh amal wapas nahi ho sakta. Tasdeeq ke liye DELETE likhein.",
+  deleteLabel: "Tasdeeq ke liye DELETE likhein", deleteForever: "Hamesha ke liye delete karein",
+  exportFailed: "Export nakaam raha. Apna connection check karke dobara koshish karein.", exportDone: "Aap ka data export download ho gaya.", deleteFailed: "Account delete nahi ho saka. Dobara koshish karein.",
+};

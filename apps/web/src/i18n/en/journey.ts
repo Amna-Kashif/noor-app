@@ -1,0 +1,17 @@
+export const journey = {
+  title: "My Journey", subtitle: "Your learning and spiritual growth, all in one place. Small steps count.",
+  today: "Today", goalsToday: "Today's goals", goalsMet: "{a} of {b} daily goals done", noGoals: "You haven't set any daily goals yet.", openGoals: "Open daily goals", setGoals: "Choose your goals",
+  progressTitle: "Your learning progress", tafseerPassages: "Tafseer passages learned", namesLearned: "Names of Allah learned", prophetsLearned: "Prophets learned",
+  dueTitle: "Ready to revise", dueText: "{n} item(s) are ready for revision.", dueNone: "Nothing is due for revision today. Well done.", revise: "Open memorization centre",
+  quizzes: "Quizzes taken", quizzesWeek: "{n} this week", startQuiz: "Take a quiz",
+  dailyLearning: "Learn something today", nameOfDay: "Name of the day", prophetOfDay: "Prophet of the day", tafseerOfDay: "Tafseer of the day", hadithOfDay: "Hadith of the day",
+  openName: "Open the name", openProphet: "Open the story", openTafseer: "Open the passage", unavailable: "Couldn't load this now.",
+  hadithSource: "Forty Hadith of an-Nawawi, no. {n} — text from the open hadith-api dataset", hadithGrades: "Grading shown by the dataset: {g}", hadithNoGrade: "The dataset shows no separate grading for this collection; Nawawi's collection is widely accepted as authentic. Check with a scholar for rulings.", hadithEng: "English", hadithAr: "Arabic",
+  hadithOfflineHint: "Hadith text is loaded from the internet and cached after you open it once.",
+  journal: "Personal journal", journalHint: "Write a reflection, a gratitude note or a du'a. It is private to your account and syncs between your devices.",
+  kindReflection: "Reflection", kindGratitude: "Gratitude", kindDua: "Du'a", entryPlaceholder: "Write here…", saveEntry: "Save entry", noEntries: "No entries yet. Your first note will appear here.", deleteEntry: "Delete entry",
+  prompts: "Prompt for today",
+  explore: "Explore", exploreText: "Everything you can learn in Noor",
+  pr0: "What is one blessing you noticed today?", pr1: "Which act of kindness could you do tomorrow?", pr2: "What did you learn today that you want to remember?",
+  pr3: "Whom are you grateful for, and have you thanked them?", pr4: "What is one small habit you want to keep this week?", pr5: "What would you like to ask Allah for in your du'a today?", pr6: "What worry can you hand over to Allah right now?",
+} as const;

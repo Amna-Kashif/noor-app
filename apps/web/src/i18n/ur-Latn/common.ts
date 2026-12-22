@@ -1,0 +1,20 @@
+import type { Dict } from "../types";
+export const common: Dict<"common"> = {
+  appName: "Noor", loading: "Load ho raha hai…", retry: "Dobara koshish", tryAgain: "Dobara koshish karein", save: "Mehfooz karein", cancel: "Mansookh", delete: "Mitayein", edit: "Tabdeel karein", close: "Band karein",
+  back: "Peeche", next: "Agla", previous: "Pichla", continue: "Jaari rakhein", finish: "Mukammal", skip: "Chhor dein", add: "Shamil karein", done: "Ho gaya", yes: "Ji haan", no: "Nahin",
+  search: "Talash", language: "Zubaan", today: "Aaj", yesterday: "Kal", all: "Sab", none: "Koi nahin", more: "Mazeed", less: "Kam", showMore: "Mazeed dikhayein", showLess: "Kam dikhayein",
+  favourite: "Pasandeeda", favourites: "Pasandeeda", favouritesOnly: "Sirf pasandeeda", saved: "Mehfooz", save2: "Baad ke liye rakhein", share: "Share karein", copy: "Copy karein", copied: "Copy ho gaya", download: "Download karein",
+  learned: "Seekh liya", markLearned: "Seekh liya — nishan lagayen", markedLearned: "✓ Seekh liya", revise: "Dohrayein", reflect: "Ghaur karein",
+  source: "Hawala", sources: "Hawale", reference: "Hawala", grading: "Darja",
+  arabic: "Arabi", translation: "Tarjuma", transliteration: "Roman mein talaffuz", english: "English", romanUrdu: "Roman Urdu",
+  editorial: "Noor ki taraf se editorial khulasa — mustanad matn ka hissa nahin",
+  sourced: "Mustanad matn",
+  draftRomanUrdu: "Roman Urdu musawwada — kisi ahl-e-ilm ne abhi nazar-e-sani nahin ki. Arabi matn aur hawale jaise hain waise hi hain.",
+  offlineSaved: "Offline — tabdeeliyan is device par mehfooz hain",
+  unavailable: "Dastiyab nahin", unavailableOffline: "Aap offline hain aur yeh abhi download nahin hua. Ek baar online khol kar mehfooz kar lein.",
+  loadError: "Yeh load nahin ho saka. Dobara koshish karein.", notFound: "Yeh nahin mila.", emptyTitle: "Abhi yahan kuch nahin",
+  streak: "{n} din ka silsila", days: "{n} din", minutes: "{n} minute", progress: "Pesh-raft", of: "{b} mein se {a}", items: "{n} cheezein",
+  skipToContent: "Seedha mazmoon par jayein", signOut: "Sign out", settings: "Settings",
+  viewAll: "Sab dekhein", open: "Kholein", learnMore: "Mazeed seekhein", quizMe: "Mera imtihan lein", startQuiz: "Quiz shuru karein", score: "Score: {b} mein se {a}", correct: "Durust", incorrect: "Durust nahin",
+  reduceMotionNote: "Aap ki settings ki wajah se animation kam hain.",
+};

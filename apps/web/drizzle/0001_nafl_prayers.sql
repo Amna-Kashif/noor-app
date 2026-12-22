@@ -1,0 +1,2 @@
+ALTER TABLE "prayer_logs" DROP CONSTRAINT "pl_prayer";--> statement-breakpoint
+ALTER TABLE "prayer_logs" ADD CONSTRAINT "pl_prayer" CHECK ("prayer_logs"."prayer" in ('fajr','dhuhr','asr','maghrib','isha','tahajjud','ishraq','duha','rawatib','witr','taraweeh','tahiyyat'));
